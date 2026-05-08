@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saniya Suthar – Aspiring Data Analyst. BCA Student at MLSU University, Udaipur. Skilled in Python, SQL, Pandas, and Data Analytics." />
+  <meta name="keywords" content="Data Analyst, Python, SQL, Pandas, Excel, Udaipur, MLSU, BCA, Fresher" />
+  <meta name="author" content="Saniya Suthar" />
+  <title>Saniya Suthar | Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo"><span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow fade-up">Hello, I'm</p>
+      <h1 class="hero-name fade-up delay-1">
+        <span class="name-reveal">Saniya</span>
+        <span class="name-reveal delay-sm">Suthar</span>
+      </h1>
+      <p class="hero-role fade-up delay-2">Aspiring Data Analyst</p>
+      <p class="hero-tagline fade-up delay-3">
+        Turning raw data into meaningful insights<br class="br-desktop" /> and smarter decisions.
+      </p>
+      <div class="hero-cta fade-up delay-4">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+      </div>
+      <div class="hero-scroll fade-up delay-5">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">The Analyst Behind the Numbers</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I'm a motivated BCA student at MLSU University, Udaipur, with a deep passion for uncovering stories hidden in data.
+          </p>
+          <p>
+            My journey into data analytics started with curiosity—why do businesses succeed or fail? I believe the answer lies in the numbers. I've built a strong foundation in Python, SQL, and Pandas, and I'm constantly expanding my toolkit to include dashboards, reporting, and database management.
+          </p>
+          <p>
+            I'm driven by clean solutions. Whether it's writing optimized SQL queries, cleaning messy Excel sheets, or analyzing customer behavior, I approach every problem with structured thinking and a detail-oriented mindset.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">9+</span>
+              <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">2026</span>
+              <span class="stat-label">Graduating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal delay-1">
+          <div class="analytics-card">
+            <div class="analytics-bar-chart">
+              <div class="bar-group">
+                <div class="bar-label">Python</div>
+                <div class="bar-track"><div class="bar-fill" style="--pct:85%"></div></div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">SQL</div>
+                <div class="bar-track"><div class="bar-fill" style="--pct:80%"></div></div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">Excel</div>
+                <div class="bar-track"><div class="bar-fill" style="--pct:78%"></div></div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">Pandas</div>
+                <div class="bar-track"><div class="bar-fill" style="--pct:75%"></div></div>
+              </div>
+              <div class="bar-group">
+                <div class="bar-label">Reporting</div>
+                <div class="bar-track"><div class="bar-fill" style="--pct:72%"></div></div>
+              </div>
+            </div>
+            <div class="analytics-footer">Skill Proficiency Overview</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">My Technical Toolkit</h2>
+      </div>
+     <div class="skills-categories">
+
+  <div class="skill-category reveal">
+    <h3 class="category-title"><span class="cat-icon">📊</span> Data Analysis</h3>
+    <div class="skill-tags">
+      <a href="https://pandas.pydata.org/docs/user_guide/missing_data.html" target="_blank" rel="noopener" class="skill-tag">Data Cleaning</a>
+      <a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener" class="skill-tag">Data Analysis</a>
+      <a href="https://matplotlib.org/stable/" target="_blank" rel="noopener" class="skill-tag">Reporting</a>
+      <a href="https://matplotlib.org/stable/gallery/index.html" target="_blank" rel="noopener" class="skill-tag">Visualization</a>
+    </div>
+  </div>
+
+  <div class="skill-category reveal delay-1">
+    <h3 class="category-title"><span class="cat-icon">💻</span> Programming</h3>
+    <div class="skill-tags">
+      <a href="https://docs.python.org/3/" target="_blank" rel="noopener" class="skill-tag">Python</a>
+      <a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener" class="skill-tag">SQL</a>
+      <a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener" class="skill-tag">Pandas</a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener" class="skill-tag">JavaScript</a>
+    </div>
+  </div>
+
+  <div class="skill-category reveal delay-2">
+    <h3 class="category-title"><span class="cat-icon">🛠️</span> Tools</h3>
+    <div class="skill-tags">
+      <a href="https://support.microsoft.com/en-us/excel" target="_blank" rel="noopener" class="skill-tag">MS Excel</a>
+      <a href="https://docs.github.com/" target="_blank" rel="noopener" class="skill-tag">GitHub</a>
+      <a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener" class="skill-tag">VS Code</a>
+    </div>
+  </div>
+
+  <div class="skill-category reveal delay-3">
+    <h3 class="category-title"><span class="cat-icon">🗄️</span> Fundamentals</h3>
+    <div class="skill-tags">
+      <a href="https://www.oracle.com/database/what-is-a-relational-database/" target="_blank" rel="noopener" class="skill-tag">DBMS</a>
+      <a href="https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/How_does_the_Internet_work" target="_blank" rel="noopener" class="skill-tag">Networking</a>
+      <a href="https://www.kernel.org/doc/html/latest/" target="_blank" rel="noopener" class="skill-tag">Operating Systems</a>
+    </div>
+  </div>
+
+  <div class="skill-category reveal delay-4">
+    <h3 class="category-title"><span class="cat-icon">🧠</span> Soft Skills</h3>
+    <div class="skill-tags">
+      <span class="skill-tag skill-tag--plain">Communication</span>
+      <span class="skill-tag skill-tag--plain">Research</span>
+      <span class="skill-tag skill-tag--plain">Problem Solving</span>
+      <span class="skill-tag skill-tag--plain">Analytical Thinking</span>
+      <span class="skill-tag skill-tag--plain">AI Prompting</span>
+    </div>
+  </div>
+
+</div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Work I'm Proud Of</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-number">01</div>
+          <h3 class="project-title">Automated Sales Data Analyzer</h3>
+          <p class="project-desc">Built an automated data processing system to clean Excel sales records, upload structured data into SQL databases, and generate summarized business reports—reducing manual effort significantly.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Pandas</span><span>SQL</span><span>Excel</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-1">
+          <div class="project-number">02</div>
+          <h3 class="project-title">Retail Sales Dashboard</h3>
+          <p class="project-desc">Designed an interactive sales dashboard analyzing monthly revenue, top-performing products, and regional sales trends using dynamic visual reports.</p>
+          <div class="project-stack">
+            <span>Excel</span><span>SQL</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-2">
+          <div class="project-number">03</div>
+          <h3 class="project-title">Customer Churn Analysis</h3>
+          <p class="project-desc">Analyzed customer behavior data to identify patterns behind customer churn and generated insights to improve retention strategies for business growth.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Pandas</span><span>SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-number">04</div>
+          <h3 class="project-title">Expense Analytics Tracker</h3>
+          <p class="project-desc">Created a responsive expense tracking application with visual spending insights, monthly breakdowns, and local data storage support for personal finance management.</p>
+          <div class="project-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-1">
+          <div class="project-number">05</div>
+          <h3 class="project-title">SQL Inventory Management Analysis</h3>
+          <p class="project-desc">Developed a database-driven inventory analysis system capable of tracking stock updates, product trends, and inventory performance efficiently.</p>
+          <div class="project-stack">
+            <span>SQL</span><span>Python</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-2">
+          <div class="project-number">06</div>
+          <h3 class="project-title">Weather Data Analytics Dashboard</h3>
+          <p class="project-desc">Built a weather analytics dashboard using live API data to visualize temperature trends, humidity, and climate insights with a clean responsive UI.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>REST API</span><span>HTML</span><span>CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-btn">GitHub</a>
+            <a href="#" class="project-btn project-btn-outline">Live Demo</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">Professional Journey</h2>
+      </div>
+      <div class="exp-timeline">
+
+        <!-- Current Role -->
+        <div class="exp-item reveal">
+          <div class="exp-meta">
+            <span class="exp-badge exp-badge-active">Current</span>
+            <span class="exp-period">Mar 2026 – Present</span>
+          </div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Research Analyst</h3>
+                <p class="exp-company">Arcgate</p>
+              </div>
+              <span class="exp-type">Full-time</span>
+            </div>
+            <p class="exp-desc">
+              Working as a Research Analyst at Arcgate, conducting in-depth data research, gathering and structuring large datasets, and delivering actionable insights to support business and client decision-making. Applying analytical skills, data organization techniques, and research methodologies to produce high-quality, accurate reports.
+            </p>
+            <div class="exp-tags">
+              <span>Data Research</span>
+              <span>Analytical Reporting</span>
+              <span>Data Structuring</span>
+              <span>Business Insights</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Previous Role -->
+        <div class="exp-item reveal delay-1">
+          <div class="exp-meta">
+            <span class="exp-badge">Past</span>
+            <span class="exp-period">Sep 2025 – Mar 2026</span>
+          </div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Computer Science Teacher</h3>
+                <p class="exp-company">Local Private School, Udaipur</p>
+              </div>
+              <span class="exp-type">Teaching</span>
+            </div>
+            <p class="exp-desc">
+              Taught Computer Science to school students, covering foundational topics including programming basics, operating systems, networking, and digital literacy. Designed lesson plans, explained complex technical concepts in accessible ways, and fostered a curiosity-driven learning environment.
+            </p>
+            <div class="exp-tags">
+              <span>Teaching</span>
+              <span>Computer Science</span>
+              <span>Curriculum Design</span>
+              <span>Communication</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Education</span>
+        <h2 class="section-title">Academic Background</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2023 – 2026</span>
+            <h3 class="timeline-degree">Bachelor of Computer Applications (BCA)</h3>
+            <p class="timeline-school">MLSU University, Udaipur</p>
+            <p class="timeline-desc">Pursuing a comprehensive BCA program with focus on data structures, DBMS, networking, programming, and analytical computing. Actively developing skills in Python, SQL, and data analytics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">Completed</span>
+            <h3 class="timeline-degree">Higher Secondary Education (12th)</h3>
+            <p class="timeline-school">MGGGS Badgaon, Udaipur</p>
+            <p class="timeline-desc">Completed higher secondary education with a strong academic foundation, developing core analytical and logical reasoning skills that drive my passion for data.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/saniya-suthar-8a47bb27b " target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://github.com/SaniyaSuthar" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+      <p class="footer-credit">Designed &amp; Developed by <strong>Saniya Suthar</strong></p>
+      <p class="footer-copy">&copy; 2025 Saniya Suthar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
